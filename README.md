@@ -321,13 +321,7 @@ npm run test
 - Contact the development team
 
 
-## 👥 Team
-
-- **Frontend**: Chandler Prins(ST10268042)
-- **Backend**: Mud-dath-thir Daniels(ST10301862), Dhruv Rathod(ST10109298)
-
----
-
-**📧 Contact**: For security issues, please contact the security team directly(Dhruv, Mud-dath-thir, Chandler).
+**📧 Contact**: For security issues, please contact the security team directly(Chandler - prinschandler95@gmail.com).
 
 **YouTube Link**: https://youtu.be/w_qrp7pYbeo
+
